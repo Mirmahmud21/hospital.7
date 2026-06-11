@@ -1,0 +1,213 @@
+
+* {
+    margin: 1px;
+    padding: 1px;
+    box-sizing: border-box;
+    font-family: 'Mulish', sans-serif;
+}
+
+body {
+    background-color: #FFFFFF;
+    color: #7D7987;
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 0;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: #233348;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-circle {
+    background-color: #458FF6;
+    color: #FFFFFF;
+    width: 38px;
+    height: 38px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    font-size: 20px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #1F1534;
+    margin-left: 35px;
+    font-size: 18px;
+    opacity: 0.5;
+    font-weight: 400;
+    transition: opacity 0.3s ease, font-weight 0.3s ease;
+}
+
+.navbar a:hover, 
+.navbar a.active {
+    opacity: 1;
+    font-weight: 700;
+}
+
+.hero-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 0;
+    gap: 30px;
+}
+
+.hero-text {
+    max-width: 450px;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    line-height: 56px;
+    color: #000000;
+    margin-bottom: 25px;
+}
+
+.hero-text p {
+    font-size: 21px;
+    line-height: 32px;
+    margin-bottom: 45px;
+    font-weight: 300;
+}
+
+.btn {
+    display: inline-block;
+    padding: 16px 40px;
+    border-radius: 55px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 18px;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+
+.btn-active {
+    background-color: #458FF6;
+    color: #FFFFFF;
+}
+
+.btn-active:hover {
+    background-color: #021737;
+    box-shadow: 0px 10px 20px rgba(69, 143, 246, 0.3);
+}
+
+
+.btn-outline {
+    border: 2px solid #458FF6;
+    color: #458FF6;
+    padding: 15px 50px;
+}
+
+.btn-outline:hover {
+    background-color: #458FF6;
+    color: #FFFFFF;
+}
+.hero-image img {
+    max-width: 800px;
+    height: auto;
+}
+.services-section {
+    padding: 80px 0;
+}
+.services-title {
+    text-align: center;
+    margin-bottom: 60px;
+}
+.services-title h2 {
+    font-size: 36px;
+    color: #000000;
+    margin-bottom: 20px;
+}
+.title-line {
+    width: 56px;
+    height: 2px;
+    background-color: #000000;
+    margin: 0 auto 30px auto;
+    border-radius: 5px;
+}
+.services-title p {
+    max-width: 950px;
+    margin: 0 auto;
+    font-size: 18px;
+    font-weight: 300;
+    line-height: 30px;
+}
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 34px;
+    margin-bottom: 50px;
+}
+
+.card {
+    background: #FFFFFF;
+    border-radius: 20px;
+    padding: 45px 35px;
+    box-shadow: 10px 10px 50px rgba(0, 14, 58, 0.4);
+    cursor: pointer;
+    transition: transform 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+}
+.card .card-icon {
+    font-size: 45px;
+    margin-bottom: 30px;
+}
+.card h3 {
+    font-size: 35px;
+    color: #000000;
+    margin-bottom: 25px;
+}
+.card p {
+    font-size: 16px;
+    line-height: 28px;
+    font-weight: 300;
+}
+.card:hover, 
+.card.active {
+    background-color: #458FF6;
+    transform: translateY(-8px);
+    box-shadow: 10px 40px 50px rgba(0, 23, 54, 0.25);
+}
+.card:hover h3, .card.active h3,
+.card:hover p, .card.active p {
+    color: #c53232;
+}
+.services-action {
+    text-align: center;
+}
+
+    (max-width: 992px) {
+    .hero-section {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+    .header {
+        flex-direction: column;
+        gap: 25px;
+    }
+    .navbar a {
+        margin: 0 15px;
+    }
+}
+div img{
+    height: 450px;
+    width: 700px;
+}
